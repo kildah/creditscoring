@@ -29,7 +29,6 @@ st.set_page_config(
 
 MODEL_PATH = (
     Path(__file__).parent
-    / "hasil_credit_scoring"
     / "credit_scoring_model.joblib"
 )
 
